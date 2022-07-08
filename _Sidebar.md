@@ -2,7 +2,7 @@
 
 ## 💬스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-1)
-- [Sprint 2](https://github.com/Breaking-Dope/breaking-frontend/wiki/22.06.27-~-22.07.01-frontend-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [Sprint 2](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-2)
 - [Sprint 3](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-3)
 ## ✒회의록
 - [(22.06.14) 프론트 회의록 진행방식 및 협업 정리](https://github.com/Breaking-Dope/breaking-frontend/wiki/(22.06.14)-%ED%94%84%EB%A1%A0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D---%EC%A7%84%ED%96%89%EB%B0%A9%EC%8B%9D-%EB%B0%8F-%ED%98%91%EC%97%85-%EC%A0%95%EB%A6%AC)
