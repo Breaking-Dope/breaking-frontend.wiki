@@ -72,7 +72,8 @@ block으로 수정했을시에
 - (주기) ScrollBar를 처음에는 막연하게 라이브러리 써야지 했는데, 찾아보니까 css로 커스텀하기 쉽게 되어 있어서 라이브러리 안쓰고 UI에 맞게 구현할 수 있었다.
 
 - (주기) css grid를 처음 써봤다. 팔로워 모달에 들어가는 FollowCard들을 배치하려고 썼다. flex와 마찬가지로 grid도 레이아웃 구현할 때 사용하는 것이다. grid를 공부해보니 flex보다 더 세부적인 배치가 가능해서 신기했다. 나중에 메인 페이지에서 피드 배치할 때에도 grid를 쓸 예정이니 쓰는 법을 익혀둬야겠다고 생각했다.
-
+![](https://studiomeal.com/wp-content/uploads/2020/01/03-2.jpg)
+https://studiomeal.com/archives/533
 <br>
 
 ### **Q. 기타**
