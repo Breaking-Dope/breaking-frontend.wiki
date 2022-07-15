@@ -45,13 +45,15 @@ block으로 수정했을시에
 - (주기)  처음에는 피드 컴포넌트를 확장성을 고려해서 서브 컴포넌트를 나누어서 분리하고, 데이터를 하나하나 prop으로 가져오는 방식으로 했었다.
   그런데 구현해보니 받아와야할 데이터가 너무 많아져버렸다. 확장성을 고려한다면 서브 컴포넌트를 나누는게 맞지만, 우리가 디자인 했던 피드는 400x400 사이즈 피드가 끝이기 때문에 분리했던 서브 컴포넌트들을 없애고 Feed 컴포넌트 하나로 진행했다. 그리고 받아오는 방식을 feedData가 담겨있는 객체를 prop으로 받고 컴포넌트 안에서 가져다 쓰는 식으로 리팩토링을 진행했다.
 
-    ![Untitled 1](https://user-images.githubusercontent.com/49224104/179163425-e61058c5-c77f-4d6b-a46f-57826f98c4f6.png)
-
-    ![Untitled 2](https://user-images.githubusercontent.com/49224104/179163469-dbdaa9d4-fedb-449a-9aa4-082f7f3cb080.png)
-
-    ![Untitled 3](https://user-images.githubusercontent.com/49224104/179163480-32afc0ee-a623-4c17-9c69-4e2c6ae1295f.png)
-    ![Untitled 4](https://user-images.githubusercontent.com/49224104/179163497-8f37a707-1030-4553-b867-26e488f3c3b6.png)
-
+![](https://user-images.githubusercontent.com/49224104/179163425-e61058c5-c77f-4d6b-a46f-57826f98c4f6.png)
+![수정 전](https://user-images.githubusercontent.com/49224104/179163469-dbdaa9d4-fedb-449a-9aa4-082f7f3cb080.png)
+<br>   
+수정 전
+<br>
+![](https://user-images.githubusercontent.com/49224104/179163480-32afc0ee-a623-4c17-9c69-4e2c6ae1295f.png)
+![수정 후](https://user-images.githubusercontent.com/49224104/179163497-8f37a707-1030-4553-b867-26e488f3c3b6.png)
+<br>
+수정 후
 
 <br>
 
