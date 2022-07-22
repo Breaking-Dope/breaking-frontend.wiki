@@ -11,7 +11,7 @@
 
 ### **Q. 이번 스프린트 무엇을 했는가**
 
-- 리팩토링(PATH -> PAGR_PATH, API_PATH로 분리, msw handler 분리) 및 버그 수정
+- 리팩토링(PATH -> PAGE_PATH, API_PATH로 분리, msw handler 분리) 및 버그 수정
 - 프로필 페이지 구현
 - 메인 페이지 구현
 - Context API를 사용하여 유저정보를 전역 state로 관리
