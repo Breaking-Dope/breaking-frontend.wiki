@@ -1,4 +1,5 @@
 ## 👨‍💻기술 문서
+- [프론트 엔드의 JWT](https://github.com/Breaking-Dope/breaking-frontend/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%97%94%EB%93%9C%EC%9D%98-JWT)
 
 ## 💬스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-1)
