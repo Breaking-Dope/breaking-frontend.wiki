@@ -1,9 +1,8 @@
 ## 👨‍💻기술 문서
 - [프론트 엔드의 JWT](https://github.com/Breaking-Dope/breaking-frontend/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%97%94%EB%93%9C%EC%9D%98-JWT)
 - [소셜로그인 (구글, 카카오)](https://github.com/Breaking-Dope/breaking-frontend/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8(%EC%B9%B4%EC%B9%B4%EC%98%A4,%EA%B5%AC%EA%B8%80))
-
 - [QueryString](https://github.com/Breaking-Dope/breaking-frontend/wiki/QueryString(%EB%B6%80%EC%A0%9C:-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8))
-
+- [상태관리와 React-Query](https://github.com/Breaking-Dope/breaking-frontend/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%99%80-React-Query)
 ## 💬스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-1)
 - [Sprint 2](https://github.com/Breaking-Dope/breaking-frontend/wiki/Sprint-2)
